@@ -10,6 +10,7 @@ Foco em resolver problema real. Se não funciona, não sobe.
 
 ## Projetos em destaque
 
+- [VirusTotal-Bypass](https://github.com/Rafaelnunes-alt2/VirusTotal-Bypass) — reescrita de PE em C++17 nativo que leva binário sinalizado a 0/69 no VirusTotal, sem packer e sem stub, mantendo o binário funcional.
 - [bot-cidade-fivem](https://github.com/Rafaelnunes-alt2/bot-cidade-fivem) — whitelist de servidores FiveM via Discord, com slash commands e banco relacional.
 - [calculadora-binaria-logisim](https://github.com/Rafaelnunes-alt2/calculadora-binaria-logisim) — calculadora de 5 bits construída de portas lógicas até a cascata.
 - [pe-analyzer-cpp](https://github.com/Rafaelnunes-alt2/pe-analyzer-cpp) — parser de PE em C++17 com imports, exports e entropia.
@@ -43,9 +44,10 @@ Bots e automações para servidores de FiveM e Discord. Whitelist, painel com
 botão, logs e integração com MySQL e Postgres. Node.js e discord.js.
 
 **Baixo nível & Segurança**
-Ferramentas em C++17 que leem binário e memória sem modificar nada. Parser
-de PE, signature scanner, AES-256 e SHA-256 próprios, lógica digital no
-Logisim. Portátil Windows e Linux.
+Ferramentas em C++17 que trabalham sobre binário e memória. Leitura quando o
+alvo não deve ser tocado — parser de PE, signature scanner. Reescrita quando o
+arquivo é o próprio objetivo — mutação de PE byte a byte, sem adicionar código.
+AES-256 e SHA-256 próprios, lógica digital no Logisim. Portátil Windows e Linux.
 
 **Backend & Dados**
 Serviços com banco relacional e configuração por servidor. SQLite local,
@@ -68,12 +70,13 @@ como rodar. Leio documentação, questiono, refaço. Aprendo fazendo.
 
 ## Foco atual
 
-Linha de ferramentas de segurança em C++ — parser, scanner e análise de
-binários. Linha de produto — bots e automações que resolvem problema de
-comunidade real. Um projeto bem feito por vez, sem fábrica de repo vazio.
+Linha de ferramentas de segurança em C++ — parser, scanner, análise e
+reescrita de binários. Linha de produto — bots e automações que resolvem
+problema de comunidade real. Um projeto bem feito por vez, sem fábrica de
+repo vazio.
 
 ## Contato
 
 - GitHub: [Rafaelnunes-alt2](https://github.com/Rafaelnunes-alt2)
 - Discord: maquinzz
-- Email: r.a.f.a.elnunes2013333@gmail.com
+- Email: r.a.f.elnunes2013333@gmail.com
